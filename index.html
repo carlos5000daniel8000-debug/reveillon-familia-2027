@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b33">
+  <meta name="description" content="Celebre a chegada de 2027 com sua família.">
+  <title>Réveillon em Família | 2027</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./family-data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <canvas id="fireworks" class="fireworks" aria-hidden="true"></canvas>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+      <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+      <p class="eyebrow">UMA NOVA HISTÓRIA COMEÇA</p>
+      <h1 id="page-title">Feliz Ano-Novo,<br><span>família!</span></h1>
+      <p class="hero-copy">Que 2027 chegue cheio de união, saúde e momentos felizes para guardar no coração.</p>
+      <div class="countdown" aria-label="Contagem regressiva para 2027">
+        <div><strong id="days">--</strong><span>dias</span></div>
+        <div><strong id="hours">--</strong><span>horas</span></div>
+        <div><strong id="minutes">--</strong><span>minutos</span></div>
+        <div><strong id="seconds">--</strong><span>segundos</span></div>
+      </div>
+      <p id="countdown-message" class="countdown-message" aria-live="polite"></p>
+      <a class="scroll-link" href="#mensagem">Encontrar uma mensagem <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="lookup" id="mensagem" aria-labelledby="lookup-title">
+      <div class="section-intro">
+        <p class="eyebrow">CARINHO QUE APROXIMA</p>
+        <h2 id="lookup-title">Uma mensagem para a família</h2>
+        <p>Digite seu nome e escolha o ano para encontrar suas felicitações.</p>
+      </div>
+
+      <form id="lookup-form" class="lookup-form">
+        <label for="person-name">Seu nome</label>
+        <input id="person-name" name="personName" type="text" maxlength="80"
+          autocomplete="off" placeholder="Digite seu nome" required>
+        <label for="year">Ano</label>
+        <select id="year" name="year" required>
+          <option value="2027" selected>2027</option>
+        </select>
+        <button type="submit">Ver felicitações <span aria-hidden="true">✦</span></button>
+      </form>
+
+      <p class="public-notice">As mensagens desta página são públicas. Seu nome e o ano servem apenas para localizar felicitações; não são um login nem protegem informações privadas.</p>
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span aria-hidden="true">✦</span> Feito com carinho para celebrar juntos <span aria-hidden="true">✦</span>
+  </footer>
+</body>
+</html>
