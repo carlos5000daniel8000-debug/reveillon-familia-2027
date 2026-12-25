@@ -64,11 +64,11 @@ function renderMessages(entries) {
     challengeNote.className = "challenge-note";
     challengeNote.textContent = "Participem somente se os dois quiserem e do jeito que for confortável. Se não estiverem juntos, troquem uma mensagem carinhosa.";
     const musicTitle = document.createElement("h5");
-    musicTitle.textContent = "Músicas dos Animadinhos";
+    musicTitle.textContent = `${entry.music.title} — Animadinhos`;
     const player = document.createElement("iframe");
     player.className = "music-player";
-    player.title = "Músicas dos Animadinhos no YouTube";
-    player.src = "https://www.youtube-nocookie.com/embed/vt2jeN1f5Kk?autoplay=1";
+    player.title = `${entry.music.title} — Animadinhos no YouTube`;
+    player.src = `https://www.youtube-nocookie.com/embed/${entry.music.id}?autoplay=1`;
     player.allow = "autoplay; encrypted-media; picture-in-picture";
     player.referrerPolicy = "strict-origin-when-cross-origin";
     player.allowFullscreen = true;
@@ -76,10 +76,10 @@ function renderMessages(entries) {
     musicNote.className = "challenge-note";
     musicNote.textContent = "Se a música não começar, aperte o play no vídeo ou abra no YouTube.";
     const musicLink = document.createElement("a");
-    musicLink.href = "https://www.youtube.com/watch?v=vt2jeN1f5Kk";
+    musicLink.href = `https://www.youtube.com/watch?v=${entry.music.id}`;
     musicLink.target = "_blank";
     musicLink.rel = "noopener noreferrer";
-    musicLink.textContent = "Abrir as músicas no YouTube";
+    musicLink.textContent = "Abrir a música no YouTube";
     challenge.append(challengeTitle, partner, challengeText, challengeNote, musicTitle, player, musicNote, musicLink);
     card.append(title, message, challenge);
     results.append(card);
