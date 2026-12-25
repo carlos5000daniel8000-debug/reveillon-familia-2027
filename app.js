@@ -55,12 +55,15 @@ function renderMessages(entries) {
     challenge.className = "result-challenge";
     const challengeTitle = document.createElement("h4");
     challengeTitle.textContent = "Seu desafio divertido";
+    const partner = document.createElement("p");
+    partner.className = "challenge-partner";
+    partner.textContent = `Pessoa sorteada: ${entry.partner}`;
     const challengeText = document.createElement("p");
     challengeText.textContent = entry.challenge;
     const challengeNote = document.createElement("p");
     challengeNote.className = "challenge-note";
-    challengeNote.textContent = "Participe se quiser, do seu jeito. Não precisa enviar sua resposta.";
-    challenge.append(challengeTitle, challengeText, challengeNote);
+    challengeNote.textContent = "Participem somente se os dois quiserem. Se preferirem ou não estiverem juntos, troquem uma mensagem carinhosa.";
+    challenge.append(challengeTitle, partner, challengeText, challengeNote);
     card.append(title, message, challenge);
     results.append(card);
   }
