@@ -74,6 +74,9 @@ h2 { margin: 0; color: var(--night); font: 600 clamp(27px, 5vw, 39px)/1.2 Georgi
 .result-message + .result-message { margin-top: 12px; }
 .result-message h3 { margin: 0 0 9px; color: var(--night); font: 600 21px Georgia, serif; }
 .result-message p { margin: 0; color: #4c5870; font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.result-challenge { margin-top: 20px; padding: 18px; border-radius: 6px; background: #fcf4df; }
+.result-challenge h4 { margin: 0 0 8px; color: #76531b; font: 600 18px Georgia, serif; }
+.result-challenge .challenge-note { margin-top: 10px; color: #647087; font-size: 12px; }
 .result-status { color: var(--muted); font-size: 13px; line-height: 1.6; text-align: center; }
 
 footer { display: flex; justify-content: center; gap: 10px; padding: 22px; color: #d7dced; background: var(--night); font-size: 11px; text-align: center; }
