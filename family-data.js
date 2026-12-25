@@ -7,7 +7,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, daniel! Que o novo ano traga coragem para novos planos, serenidade para cada desafio e muitos motivos para celebrar ao lado de quem você ama.",
     partner: "vanessa",
     music: { id: "pDxJKbRUS3U", title: "Estátua" },
-    challenge: "Dancem do jeito de vocês e façam uma pose divertida quando pausarem a música!"
+    challenge: "Estátua musical: movimentem-se do jeito de vocês enquanto a música toca. Quem pausar a música escolhe uma pose para os dois fazerem!"
   },
   {
     personName: "branco",
@@ -15,7 +15,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, branco! Que 2027 seja leve, cheio de boas surpresas e de momentos especiais que aqueçam o coração.",
     partner: "joao pedro",
     music: { id: "qZsPfCLNNZ0", title: "Molim Molim" },
-    challenge: "Criem um cumprimento ao ritmo da música e repitam juntos quando quiserem!"
+    challenge: "Espelho divertido: um faz movimentos leves e o outro imita como se fosse seu reflexo. Depois, troquem de papel!"
   },
   {
     personName: "raquel",
@@ -23,7 +23,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Um lindo 2027 para você, raquel! Que cada novo dia traga esperança, carinho e oportunidades para realizar aquilo que faz seus olhos brilharem.",
     partner: "marcelo victor",
     music: { id: "11QOhPqqC40", title: "Batidão" },
-    challenge: "Enquanto a música toca, inventem um movimento simples e ensinem um ao outro!"
+    challenge: "Eco de ritmo: crie uma sequência curta de palmas ou batidinhas para a pessoa sorteada repetir. Depois, é a vez dela!"
   },
   {
     personName: "joao pedro",
@@ -31,7 +31,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, joao pedro! Que não faltem energia para perseguir seus sonhos, alegria no caminho e pessoas queridas para compartilhar as conquistas.",
     partner: "herla",
     music: { id: "oAZBsHVB2I4", title: "Tapioca" },
-    challenge: "Brinquem de espelho: um faz movimentos leves ao som da música e o outro imita!"
+    challenge: "Mímica dos bichos: represente um animal sem falar e deixe a pessoa sorteada adivinhar. Depois, troquem de vez!"
   },
   {
     personName: "cira",
@@ -39,7 +39,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que seu 2027, cira, seja repleto de paz, saúde e alegrias simples que tornam a vida tão bonita. Feliz Ano-Novo!",
     partner: "marcela vitoria",
     music: { id: "sBu6SPOi5Xw", title: "Popinha" },
-    challenge: "Escolham juntos um gesto alegre para repetir sempre que ouvirem a música!"
+    challenge: "História em dupla: comece uma história de festa com uma frase e deixem cada um acrescentar uma frase até inventarem um final engraçado!"
   },
   {
     personName: "kalina",
@@ -47,7 +47,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, kalina! Que 2027 floresça com novas possibilidades, muito afeto e dias que terminem com o coração agradecido.",
     partner: "demetrius",
     music: { id: "1_JNPJRDL2s", title: "Forrozão" },
-    challenge: "Criem uma dancinha de dois movimentos e façam juntos no ritmo da música!"
+    challenge: "Palavras proibidas: conversem por um minutinho tentando responder sem dizer 'sim' nem 'não'. Se escapar, comecem de novo!"
   },
   {
     personName: "valdiza",
@@ -55,7 +55,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Desejo um 2027 iluminado, valdiza, com saúde, tranquilidade e bons encontros. Que cada mês traga algo especial para guardar na memória.",
     partner: "welisson",
     music: { id: "zwRqS0HxEfk", title: "Borboletinha" },
-    challenge: "Marquem o ritmo com palmas ou gestos e convidem a pessoa sorteada a acompanhar!"
+    challenge: "Rimas em dupla: escolha uma palavra e revezem dizendo palavras que rimem com ela. Podem trocar de palavra quando quiserem!"
   },
   {
     personName: "thamara",
@@ -63,7 +63,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, thamara! Que este novo ciclo venha cheio de esperança, boas notícias e motivos para sorrir todos os dias.",
     partner: "cecilia",
     music: { id: "r1HQIesJz1k", title: "Boi de um Chifre Só" },
-    challenge: "Enquanto a música toca, inventem juntos uma pose de dupla e deem um nome a ela!"
+    challenge: "Mala da festa: diga um item imaginário para levar à festa. A outra pessoa repete e acrescenta outro; continuem enquanto conseguirem lembrar!"
   },
   {
     personName: "tamires",
@@ -71,7 +71,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, tamires, abra caminhos bonitos para você e traga paz para aproveitar cada conquista. Um Ano-Novo cheio de carinho!",
     partner: "valdiza",
     music: { id: "QgAhi2EoUVY", title: "Dança da Cobrinha" },
-    challenge: "Ao som da música, façam um passinho ou gesto cada um e juntem os dois numa brincadeira!"
+    challenge: "Desenho no ar: desenhe uma coisa imaginária no ar com o dedo para a pessoa sorteada adivinhar. Depois, troquem!"
   },
   {
     personName: "welisson",
@@ -79,7 +79,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, welisson! Que em 2027 você encontre força para seus projetos, alegria nas pequenas coisas e sucesso no que fizer com dedicação.",
     partner: "laura",
     music: { id: "UbXxT3bCCtI", title: "Algodão Doce" },
-    challenge: "Um escolhe uma pose e o outro imita; troquem de vez enquanto a música toca!"
+    challenge: "Duas verdades e uma invenção: diga três coisas divertidas sobre seus gostos, sendo uma inventada. A pessoa sorteada tenta descobrir qual é!"
   },
   {
     personName: "edson",
@@ -87,7 +87,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que o novo ano, edson, traga saúde, bons momentos e serenidade para seguir em frente com confiança. Feliz 2027!",
     partner: "giselly",
     music: { id: "AGtdqsQwnD4", title: "Pastelaria do Théo" },
-    challenge: "Brinquem de acompanhar a música com palmas, batidinhas ou gestos confortáveis!"
+    challenge: "Caça às cores: escolha uma cor e procurem, de onde estiverem, três objetos dessa cor. Depois, a outra pessoa escolhe outra cor!"
   },
   {
     personName: "marcelo",
@@ -95,7 +95,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, marcelo! Que seja um ano de boas escolhas, sonhos renovados e muitas ocasiões felizes junto da família e dos amigos.",
     partner: "kalina",
     music: { id: "yVrZkBdSfpY", title: "Zebra" },
-    challenge: "Dancem como preferirem e inventem juntos uma saudação musical!"
+    challenge: "Sons misteriosos: faça o som de um animal para a pessoa sorteada descobrir qual é. Depois, ela faz um som para você adivinhar!"
   },
   {
     personName: "lucas",
@@ -103,7 +103,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, lucas, seja cheio de descobertas, amizades verdadeiras e oportunidades para crescer e realizar seus planos. Feliz Ano-Novo!",
     partner: "cenir",
     music: { id: "_AvxOlXwDOA", title: "Xanana" },
-    challenge: "Criem um ritmo curtinho com palmas e vejam se a pessoa sorteada consegue repetir!"
+    challenge: "Alfabeto das frutas: escolham uma letra e tentem lembrar juntos nomes de frutas que comecem com ela!"
   },
   {
     personName: "gabriel",
@@ -111,7 +111,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, gabriel! Que a chegada de 2027 traga inspiração, bons desafios e muitas vitórias para comemorar.",
     partner: "cira",
     music: { id: "Q-4GgD72hV4", title: "Cowboy" },
-    challenge: "Escolham um instrumento imaginário cada um e façam uma pequena banda ao som da música!"
+    challenge: "Banda imaginária: escolham instrumentos de faz de conta e façam um pequeno show juntos ao som da música!"
   },
   {
     personName: "ana clara",
@@ -119,7 +119,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Desejo que 2027, ana clara, seja doce, luminoso e cheio de carinho. Que você encontre beleza nos dias comuns e alegria em cada conquista.",
     partner: "clarice",
     music: { id: "AkO8heWD3_s", title: "Melancia" },
-    challenge: "Façam juntos dois gestos de comemoração no ritmo da música!"
+    challenge: "Escolha impossível: faça à pessoa sorteada uma pergunta divertida com duas opções, como praia ou piscina. Depois, ela pergunta outra para você!"
   },
   {
     personName: "cenir",
@@ -127,7 +127,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, cenir! Que o ano novo venha com saúde, paz no coração e muitos momentos felizes compartilhados com quem é importante.",
     partner: "edson",
     music: { id: "nwmK3UK5V88", title: "Som dos Animais" },
-    challenge: "Brinquem de espelho com gestos leves: um inventa e o outro acompanha a música!"
+    challenge: "Baú de lembranças: cada um conta uma lembrança feliz ou engraçada da família que queira compartilhar!"
   },
   {
     personName: "saulo arthur",
@@ -135,7 +135,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, saulo arthur, seja uma aventura cheia de aprendizados, diversão e sonhos ganhando vida. Feliz Ano-Novo!",
     partner: "joao miguel",
     music: { id: "Rc70v-DzTDo", title: "A Formiguinha" },
-    challenge: "Inventem uma dança curtinha e congelem numa pose quando pausarem a música!"
+    challenge: "Charada da festa: pergunte à pessoa sorteada 'O que tem dentes, mas não morde?'. Depois da tentativa, conte: é o pente!"
   },
   {
     personName: "mayara",
@@ -143,7 +143,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, mayara! Que o novo ciclo traga leveza, amor por perto e confiança para fazer de cada oportunidade algo especial.",
     partner: "gabriel",
     music: { id: "f-k_7-Ac350", title: "Panettone" },
-    challenge: "Ao som da música, criem juntos um nome divertido para a dupla de vocês!"
+    challenge: "Detetives da música: escutem um pouquinho e tentem identificar juntos um instrumento ou som que aparece nela!"
   },
   {
     personName: "saulo neto",
@@ -151,7 +151,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, saulo neto! Que você tenha um ano de novas ideias, boas companhias e muitas razões para se orgulhar do caminho que percorreu.",
     partner: "raquel",
     music: { id: "dPWsGwHE-o0", title: "Cabrinha" },
-    challenge: "Acompanhem a música com palmas e façam uma pose de comemoração juntos!"
+    challenge: "Número secreto: pense em um número de um a cinco e dê três chances para a pessoa sorteada adivinhar. Depois, troquem!"
   },
   {
     personName: "luna",
@@ -159,7 +159,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que seu 2027, luna, brilhe com a mesma beleza de uma noite estrelada, trazendo sonhos, alegria e muito carinho. Feliz Ano-Novo!",
     partner: "mayara",
     music: { id: "YCokSxNa2EQ", title: "Bigodão" },
-    challenge: "Façam gestos de coração no ritmo da música e inventem uma pose de dupla!"
+    challenge: "Hora da piada: cada um conta uma piadinha leve ou inventa uma pergunta engraçada para fazer o outro sorrir!"
   },
   {
     personName: "laura",
@@ -167,7 +167,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, laura! Que cada etapa deste ano traga esperança renovada, momentos felizes e todo o afeto que você merece.",
     partner: "yasmim",
     music: { id: "M7178AqWA4E", title: "Vassourinha" },
-    challenge: "Enquanto a música toca, cada um inventa um gesto e o outro tenta repetir!"
+    challenge: "Dança da memória: invente um gesto; a outra pessoa repete e acrescenta outro. Continuem até criarem uma sequência de três gestos!"
   },
   {
     personName: "joao miguel",
@@ -175,7 +175,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, joao miguel, venha cheio de aventuras boas, descobertas e motivos para sorrir. Um Ano-Novo incrível para você!",
     partner: "tamires",
     music: { id: "fZHNd8y3H00", title: "Billy Cutico" },
-    challenge: "Façam uma dancinha ou gestos sentados e congelem quando pausarem a música!"
+    challenge: "Ache o objeto: escolha algo que os dois consigam ver e dê pistas sobre ele sem dizer o nome, até a pessoa sorteada descobrir!"
   },
   {
     personName: "valentila",
@@ -183,7 +183,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, valentila! Que 2027 seja generoso em saúde, paz e alegrias, e que seus dias sejam cercados de carinho.",
     partner: "helena",
     music: { id: "4LsE8OOPmAU", title: "Japonês" },
-    challenge: "Imaginem que são estrelas da música e façam juntos uma pose de apresentação!"
+    challenge: "Locutores da festa: cada um apresenta o outro como uma estrela, inventando um talento divertido e respeitoso!"
   },
   {
     personName: "maria luiza",
@@ -191,7 +191,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que o novo ano, maria luiza, traga luz aos seus planos, amor às suas jornadas e muitas lembranças felizes. Feliz 2027!",
     partner: "ana clara",
     music: { id: "IFnR92D5FQw", title: "Tchu Tcha Tchu Tcha" },
-    challenge: "Inventem um cumprimento carinhoso e repitam juntos no ritmo da música!"
+    challenge: "Pedra, papel ou tesoura: disputem três rodadas amigáveis e comemorem juntos no final!"
   },
   {
     personName: "marcelo victor",
@@ -199,7 +199,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, marcelo victor! Que este ciclo seja repleto de realizações, amizade sincera e momentos que façam valer cada esforço.",
     partner: "saulo arthur",
     music: { id: "urkgTZipw8E", title: "Dança do Robô" },
-    challenge: "Criem uma sequência de dois gestos e desafiem um ao outro a acompanhar a música!"
+    challenge: "Robô musical: dê comandos simples como 'ligar', 'pausar' e 'devagar' para a pessoa sorteada interpretar. Depois, troquem!"
   },
   {
     personName: "thamires",
@@ -207,7 +207,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que seu Ano-Novo, thamires, comece com esperança e siga cheio de paz, boas notícias e sonhos se tornando realidade.",
     partner: "branco",
     music: { id: "bbznO3503sI", title: "Boi Policial" },
-    challenge: "Dancem do jeito de vocês e terminem com uma pose de comemoração!"
+    challenge: "História ao contrário: inventem o final de uma aventura e, juntos, imaginem o que aconteceu antes dele!"
   },
   {
     personName: "yasmim",
@@ -215,7 +215,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, yasmim! Que a alegria acompanhe seus passos e que o ano traga descobertas lindas, saúde e muito amor.",
     partner: "marcelo",
     music: { id: "siieCEJ3xsE", title: "Diminutivos" },
-    challenge: "Escolham um animal divertido e inventem gestos inspirados nele ao som da música!"
+    challenge: "Jogo dos opostos: diga uma palavra simples, como 'grande', e a pessoa sorteada responde com o contrário. Depois, invertam!"
   },
   {
     personName: "cecilia",
@@ -223,7 +223,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, cecilia, seja um ano de serenidade, carinho e novas alegrias. Que você tenha sempre bons motivos para celebrar.",
     partner: "daniel",
     music: { id: "0OI9KLXI36g", title: "Tutubarão" },
-    challenge: "Escolham um gesto que represente alegria e façam juntos no ritmo da música!"
+    challenge: "Voz das emoções: diga 'feliz ano novo' com uma emoção escolhida, sem contar qual é. A pessoa sorteada tenta adivinhar e depois troca com você!"
   },
   {
     personName: "phablo",
@@ -231,7 +231,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, phablo! Que não faltem disposição para seus objetivos, boas surpresas pelo caminho e felicidade nas pequenas vitórias.",
     partner: "lucas",
     music: { id: "gXVhzDup0UA", title: "Tatu-Bola" },
-    challenge: "Criem um aperto de mão divertido ou uma saudação de longe no ritmo da música!"
+    challenge: "Superpoder da dupla: cada um inventa um poder engraçado e vocês decidem como os dois poderes ajudariam numa festa!"
   },
   {
     personName: "clarice",
@@ -239,7 +239,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Desejo um 2027, clarice, cheio de momentos acolhedores, sonhos renovados e muitas alegrias ao lado de pessoas queridas.",
     partner: "thamires",
     music: { id: "SaxmCryNX2E", title: "Dança da Galinha" },
-    challenge: "Façam uma pequena contagem regressiva e celebrem juntos enquanto a música toca!"
+    challenge: "Comercial maluco: inventem um produto de faz de conta para a festa e façam juntos uma propaganda curtinha dele!"
   },
   {
     personName: "demetrius",
@@ -247,7 +247,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, demetrius! Que este novo capítulo traga confiança, bons encontros e muitas conquistas para comemorar.",
     partner: "valentila",
     music: { id: "wCGwLJoQsHQ", title: "Forrozim" },
-    challenge: "Imaginem um nome engraçado para uma banda de duas pessoas e comemorem ao som da música!"
+    challenge: "Quem sou eu? Pense em uma fruta e deixe a pessoa sorteada fazer perguntas de sim ou não para descobrir. Depois, troquem!"
   },
   {
     personName: "herla",
@@ -255,7 +255,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que o ano novo, herla, chegue trazendo paz, saúde e um mundo de motivos para sorrir. Que 2027 seja muito especial!",
     partner: "luna",
     music: { id: "2fYklQhOQIo", title: "Festa Junina" },
-    challenge: "Façam juntos uma pose divertida e troquem de pose quando pausarem a música!"
+    challenge: "Três palavras: cada um escolhe uma palavra alegre e, juntos, inventem uma frase de Ano-Novo usando as duas e a palavra 'festa'!"
   },
   {
     personName: "vanessa",
@@ -263,7 +263,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz Ano-Novo, vanessa! Que 2027 seja repleto de amor, tranquilidade e oportunidades bonitas para fazer seus desejos florescerem.",
     partner: "maria luiza",
     music: { id: "Xpm_OxwLKfk", title: "Boi Chorão" },
-    challenge: "Criem uma saudação alegre e façam juntos no ritmo da música!"
+    challenge: "Cumprimento da sorte: escolham juntos entre um abraço, um aperto de mão ou um aceno e desejem um feliz Ano-Novo!"
   },
   {
     personName: "giselly",
@@ -271,7 +271,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Que seu 2027, giselly, seja alegre, cheio de luz e cercado por pessoas que fazem bem. Feliz Ano-Novo e muitas realizações!",
     partner: "saulo neto",
     music: { id: "O-UaPJM5mWQ", title: "Sim ou Não" },
-    challenge: "Inventem juntos um ritmo com palmas ou gestos e acompanhem a música!"
+    challenge: "Trava-língua inventado: criem juntos uma frase curta com palavras que comecem com a mesma letra e tentem dizê-la devagar!"
   },
   {
     personName: "marcela vitoria",
@@ -279,7 +279,7 @@ window.FAMILY_GREETINGS = [
     greeting: "Feliz 2027, marcela vitoria! Que cada novo passo venha acompanhado de confiança, carinho e alegrias para celebrar.",
     partner: "phablo",
     music: { id: "Zc9SdHWVruQ", title: "Coxinha de Frango" },
-    challenge: "Criem uma pose de dupla e façam uma pequena dança ou gestos ao som da música!"
+    challenge: "Cidade imaginária: inventem juntos o nome de uma cidade alegre e escolham uma atração divertida para ela!"
   },
   {
     personName: "helena",
@@ -287,6 +287,6 @@ window.FAMILY_GREETINGS = [
     greeting: "Que 2027, helena, traga dias tranquilos, sonhos renovados e muitos momentos felizes ao lado de quem você ama. Feliz Ano-Novo!",
     partner: "thamara",
     music: { id: "IupfT-4YSa0", title: "Olha a Água" },
-    challenge: "Brinquem de espelho: cada um inventa um gesto alegre para o outro copiar com a música!"
+    challenge: "Par ou ímpar: cada um mostra uma quantidade de dedos, somem e descubram se deu par ou ímpar. Façam três rodadas!"
   }
 ];
