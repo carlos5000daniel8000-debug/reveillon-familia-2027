@@ -54,7 +54,7 @@ function renderMessages(entries) {
     const challenge = document.createElement("section");
     challenge.className = "result-challenge";
     const challengeTitle = document.createElement("h4");
-    challengeTitle.textContent = "Seu desafio divertido";
+    challengeTitle.textContent = "Sua brincadeira musical";
     const partner = document.createElement("p");
     partner.className = "challenge-partner";
     partner.textContent = `Pessoa sorteada: ${entry.partner}`;
@@ -62,8 +62,25 @@ function renderMessages(entries) {
     challengeText.textContent = entry.challenge;
     const challengeNote = document.createElement("p");
     challengeNote.className = "challenge-note";
-    challengeNote.textContent = "Participem somente se os dois quiserem. Se preferirem ou não estiverem juntos, troquem uma mensagem carinhosa.";
-    challenge.append(challengeTitle, partner, challengeText, challengeNote);
+    challengeNote.textContent = "Participem somente se os dois quiserem e do jeito que for confortável. Se não estiverem juntos, troquem uma mensagem carinhosa.";
+    const musicTitle = document.createElement("h5");
+    musicTitle.textContent = "Músicas dos Animadinhos";
+    const player = document.createElement("iframe");
+    player.className = "music-player";
+    player.title = "Músicas dos Animadinhos no YouTube";
+    player.src = "https://www.youtube-nocookie.com/embed/vt2jeN1f5Kk?autoplay=1";
+    player.allow = "autoplay; encrypted-media; picture-in-picture";
+    player.referrerPolicy = "strict-origin-when-cross-origin";
+    player.allowFullscreen = true;
+    const musicNote = document.createElement("p");
+    musicNote.className = "challenge-note";
+    musicNote.textContent = "Se a música não começar, aperte o play no vídeo ou abra no YouTube.";
+    const musicLink = document.createElement("a");
+    musicLink.href = "https://www.youtube.com/watch?v=vt2jeN1f5Kk";
+    musicLink.target = "_blank";
+    musicLink.rel = "noopener noreferrer";
+    musicLink.textContent = "Abrir as músicas no YouTube";
+    challenge.append(challengeTitle, partner, challengeText, challengeNote, musicTitle, player, musicNote, musicLink);
     card.append(title, message, challenge);
     results.append(card);
   }
